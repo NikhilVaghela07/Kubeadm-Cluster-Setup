@@ -1,6 +1,6 @@
 terraform {
   backend "s3" {
-    bucket = "kuberentes-cluster-kubeadm"
+    bucket = "kuberentes-cluster-kubeadmm"
     key    = "terraform.tfstate"
     region = "us-east-1"
   }
