@@ -53,7 +53,7 @@ terraform.rc
 *.pem
 *.sh
 /Script.sh
+terraform/.terraform.lock.hcl
 terraform/terraform.tfstate.backup
 terraform/.terraform.tfstate.lock.info
-/ansible/roles/control-plan/files/config
 ansible/roles/control-plan/files/config

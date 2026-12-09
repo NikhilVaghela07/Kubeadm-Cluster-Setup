@@ -1,5 +1,9 @@
 pipeline {
-    agent any
+    
+    agent {
+        label 'remote-node'
+    }
+
     environment {
         TF_VARS_FILE = credentials('terraform-tfvars')
         AWS_ACCESS_KEY_ID     = credentials('access-key')
@@ -7,7 +11,6 @@ pipeline {
         AWS_REGION = credentials('region')
     }
     stages {
-        
         stage('Starting') {
             steps {
                 echo "Starting the pipeline"
