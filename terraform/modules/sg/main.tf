@@ -2,6 +2,14 @@ resource "aws_security_group" "sg" {
   name = var.sg_name
   tags = var.tags
 
+  ingress {
+    description = "Allow communication between cluster nodes"
+    from_port   = 0
+    to_port     = 0
+    protocol    = "-1"
+    self        = true
+  }
+
   dynamic "ingress" {
     for_each = toset(var.ports)
     content {
